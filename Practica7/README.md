@@ -30,6 +30,8 @@ la misma secuencia**, como pide la guía.
 2. Python (ejecuta y compara con Java):
    ```
    cd python
+   python3 -m venv .venv
+   source .venv/bin/activate
    pip install numpy pandas matplotlib
    python main.py --comparar                    # opcional: --semilla 999
    ```
