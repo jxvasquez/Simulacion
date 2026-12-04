@@ -6,5 +6,3 @@ Con forma $k>0$ y escala $\theta>0$, la densidad es $x^{k-1}e^{-x/\theta}/(\Gamm
 - **Corrida académica.** $k=2.5,\ \theta=2$. La forma fraccionaria muestra un caso distinto de Erlang con media 5 y varianza 10.
 - **Aceptación-rechazo.** La propuesta exponencial tiene media $k\theta$. Con $k>1$ el cociente alcanza su máximo en $x=k\theta$, con $M=k^k e^{1-k}/\Gamma(k)$. Para $k=1$, $M=1$. El modo directo está disponible también con $k<1$.
 - **Aplicación.** Modelar duraciones de operaciones de almacenamiento cuando los tiempos son positivos y asimétricos.
-
-[Gráfico de la corrida](../informe/evidencias/gamma.png)

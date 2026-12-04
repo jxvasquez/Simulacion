@@ -7,4 +7,4 @@ Erlang es la suma de $k$ variables exponenciales independientes con la misma tas
 - **Aceptación-rechazo.** La propuesta exponencial tiene media $k/\lambda$ y se aplica la misma cota que en Gamma con forma entera. Con $k=1$ coincide con Exponencial.
 - **Aplicación.** Modelar el tiempo de una petición con varias etapas secuenciales independientes de igual tasa.
 
-[Gráfico de la corrida](../informe/evidencias/erlang.png) · [Modelo Gamma](gamma.md)
+[Modelo Gamma](gamma.md)

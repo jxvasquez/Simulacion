@@ -49,7 +49,8 @@ Consulta las fórmulas, los soportes y las envolventes de muestreo. [Documentaci
 │   ├── services/      Simulación, comparación, convergencia y exportación
 │   └── ui/            Ventana, componentes y páginas de PySide6
 ├── tests/             Pruebas de dominio, servicios, interfaz e integración
-└── docs/              Guía académica, fundamentos, informe y evidencias
+└── docs/              Guía académica, especificación, diseño y verificación técnica
+    └── matematica/    Distribuciones, muestreo y estadística
 ```
 
 La interfaz obtiene los modelos del registro y delega las corridas en los servicios. La estadística, los gráficos y la exportación usan las muestras de la misma corrida. [Diseño técnico](docs/PLAN.md)
@@ -133,13 +134,11 @@ python -m pip check
 
 Las pruebas de interfaz usan Qt en modo `offscreen`. [Configuración de GitHub Actions](.github/workflows/ci.yml)
 
-## Resultados académicos
+## Corrida de referencia
 
-En **Comparación general**, selecciona **Aceptación-rechazo**, **10 000 muestras** y **semilla 42**, y pulsa **Ejecutar las nueve**. La corrida usa los parámetros predeterminados de cada modelo y calcula la varianza muestral con `ddof=1`. Para la reproducción exacta, el manifiesto registra el entorno, las versiones y las huellas SHA-256 de las muestras. [Informe académico](docs/informe/informe.md) · [Manifiesto de la corrida](docs/informe/evidencias/corrida.json)
+En **Comparación general**, selecciona **Aceptación-rechazo**, **10 000 muestras** y **semilla 42**, y pulsa **Ejecutar las nueve**. La corrida usa los parámetros predeterminados de cada modelo y calcula la varianza muestral con `ddof=1`. Con los mismos parámetros, método, semilla y entorno se reproducen las muestras. [Reproducibilidad](docs/PLAN.md#7-reproducibilidad)
 
-- Las medias y varianzas experimentales de las nueve distribuciones quedaron dentro de las tolerancias de la práctica. [Tabla de resultados](docs/informe/evidencias/tabla-guia.csv) · [Verificación técnica](docs/informe/verificacion.md)
-- Triangular y Exponencial obtuvieron tasas de aceptación de 49,31 % y 50,11 %, respectivamente. Con sus envolventes, ambas tienen una tasa teórica de 50 %. El informe compara cada tasa experimental con su $1/M$ y con el 50 % solicitado en la guía. [Tasas de aceptación](docs/informe/evidencias/tasas-de-aceptacion.csv)
-- En el análisis de la Normal, con 20 réplicas por tamaño, el error absoluto medio de la estimación de la media bajó de 0,856540 a 0,022061 entre 100 y 100 000 muestras. [Resultados de convergencia](docs/informe/informe.md#influencia-del-tamaño-de-muestra)
+La aplicación muestra las tasas experimentales junto a las tasas teóricas $1/M$ y la referencia del 50 %. Con sus envolventes, Triangular y Exponencial tienen una tasa teórica del 50 %. [Aceptación-rechazo](docs/matematica/acceptance_rejection.md) · [Verificación técnica](docs/TASKS.md)
 
 ## Autores
  - Jostin Vasquez

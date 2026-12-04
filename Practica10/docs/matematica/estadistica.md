@@ -5,5 +5,3 @@ La media experimental se calcula con $\bar{x}=\sum x_i/n$. La varianza muestral 
 Para la media, $\operatorname{Var}(\bar X)=\sigma^2/n$. El análisis de convergencia promedia errores absolutos de la media y errores relativos de la varianza en réplicas independientes. Para una media normal, o asintóticamente bajo las hipótesis del teorema central del límite, $E|\bar X-\mu|$ se aproxima por $\sigma\sqrt{2/\pi}/\sqrt n$. Las réplicas individuales fluctúan y la tendencia global es la que se contrasta.
 
 El error relativo divide por el valor teórico en valor absoluto. Si este vale cero, se marca ausente. El indicador $z=(\bar{x}-\mu)/(\sigma/\sqrt n)$ expresa errores estándar respecto de la media teórica. La lectura de cercanía a dos errores estándar es descriptiva.
-
-[Tabla ampliada](../informe/evidencias/resultados.csv) · [Experimento de convergencia](../informe/evidencias/convergencia-normal.csv)

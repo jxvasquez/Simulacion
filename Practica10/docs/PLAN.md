@@ -1,6 +1,6 @@
 # Arquitectura y diseño técnico
 
-[Especificación](SPEC.md) · [Verificación de la entrega](TASKS.md)
+[Especificación](SPEC.md) · [Verificación técnica](TASKS.md)
 
 ## 1. Stack tecnológico
 
@@ -85,9 +85,11 @@ flowchart TD
 │       └── pages/
 ├── tests/
 └── docs/
-    ├── matematica/
-    └── informe/
-        └── evidencias/
+    ├── guia-practica.pdf
+    ├── SPEC.md
+    ├── PLAN.md
+    ├── TASKS.md
+    └── matematica/
 ```
 
 `core` define los contratos, la validación común, las semillas y el descubrimiento de distribuciones. `ui` reúne la ventana, los componentes, el hilo de trabajo y las cinco páginas. `tests` contiene pruebas unitarias, de conformidad, de interfaz y de integración académica.
@@ -270,7 +272,7 @@ En aceptación-rechazo se muestran las tasas experimental y teórica (1/M) y las
 
 ### 6.5 Corrida académica
 
-Como interpretación conservadora pendiente de confirmación docente, usar `run_all(n=10_000, seed=42, method="acceptance_rejection")` con parámetros predeterminados y las nueve envolventes verificadas. Una envolvente inválida bloquea esa corrida e identifica la distribución. La tabla de la guía conserva sus cinco columnas, con método y condiciones en el texto que la acompaña. Exportar tabla ampliada, nueve figuras y evidencia de esa misma corrida con método, semilla, parámetros, conteos, tasas y versiones de librerías. El informe enlaza el video de demostración.
+Como interpretación conservadora pendiente de confirmación docente, usar `run_all(n=10_000, seed=42, method="acceptance_rejection")` con parámetros predeterminados y las nueve envolventes verificadas. Una envolvente inválida bloquea esa corrida e identifica la distribución. La tabla de la guía conserva sus cinco columnas. La aplicación permite exportar los resultados de la tabla ampliada en CSV y los gráficos en PNG. El CSV incluye el método, la semilla, los parámetros, los conteos y las tasas de la corrida.
 
 ## 7. Reproducibilidad
 

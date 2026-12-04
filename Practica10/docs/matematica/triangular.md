@@ -11,5 +11,3 @@ $$
 - **Corrida académica.** $a=0,\ c=3,\ b=10$. La moda desplazada ilustra una estimación de tiempo asimétrica.
 - **Aceptación-rechazo.** La propuesta uniforme tiene densidad $1/(b-a)$. La altura máxima de la triangular da $M=2$, incluso con moda en un extremo.
 - **Aplicación.** Estimar la duración de una tarea a partir de tiempos mínimo, máximo y más probable.
-
-[Gráfico de la corrida](../informe/evidencias/triangular.png)

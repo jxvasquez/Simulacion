@@ -22,5 +22,3 @@ $$
 M_{\mathrm{SU}}=\delta\sqrt{\pi/2}\,e^{1/(2\delta^2)}\cosh(\gamma/\delta).
 $$
 La cota aplicada da una tasa teórica $1/M_{\mathrm{SU}}$ de aproximadamente 34.61 % con los valores predeterminados. Si la cota supera 100, la aplicación indica que la envolvente está fuera del límite operativo.
-
-[Gráfico de la corrida](../informe/evidencias/johnson.png)
