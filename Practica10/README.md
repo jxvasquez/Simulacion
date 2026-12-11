@@ -67,7 +67,7 @@ Clona el repositorio y entra en su directorio.
 
 ```text
 git clone git@github.com:jxvasquez/practica10-ejemplo.git
-cd practica10-ejemplo
+cd Practica10
 ```
 
 Crea el entorno virtual e instala la aplicación junto con las herramientas de pruebas. Los ejemplos usan Python 3.13. Si tienes otra de las versiones indicadas, sustituye el número de versión.
