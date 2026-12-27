@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Java
+java/out/
+*.class
+
+# Resultados generados al ejecutar
+python/resultados/
+java/resultados/
+comparacion/resultados/
+
+# IDE
+.idea/
+.vscode/
+*.iml
