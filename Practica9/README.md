@@ -362,6 +362,6 @@ Archivos en `comparacion/resultados/`:
 
 ## Autor
 
-- **Estudiante:** _Tu nombre_
+- **Estudiante:** _Jostin Xavier Vasquez Calderón_
 - **Asignatura:** Simulación – 5.º ciclo, Ingeniería en Computación
 - **Universidad Nacional de Loja**, noviembre de 2026
